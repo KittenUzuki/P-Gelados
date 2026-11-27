@@ -823,3 +823,27 @@ Memory consumption went from 153.6 MB to 150.5 MB.
 Total: 7.851792 ms (FindLiveObjects: 0.425166 ms CreateObjectMapping: 0.269375 ms MarkObjects: 5.512417 ms  DeleteObjects: 1.644041 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 2352.709341 seconds.
+  path: Assets/Hosh/Stylized Penguin (Free)/Art/Textures/HoshPalette_lite.png
+  artifactKey: Guid(c1b084e1c2e4241439a03d90e323129f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Hosh/Stylized Penguin (Free)/Art/Textures/HoshPalette_lite.png using Guid(c1b084e1c2e4241439a03d90e323129f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0a7176db26f85c670ca69b88602b4834') in 0.048518875 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+  artifactKey: Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset using Guid(8f586378b4e144a9851e7b34d9b748ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '946a6ff6291662c7330c981cea110fc7') in 0.380611625 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Art/PG_AguaOndas.png
+  artifactKey: Guid(9d6513638243549eeaccd579ece154cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/PG_AguaOndas.png using Guid(9d6513638243549eeaccd579ece154cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '37ef410ad1a622fae14afa5008dd9437') in 0.004968791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
